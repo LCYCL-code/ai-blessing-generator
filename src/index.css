@@ -1,0 +1,45 @@
+/* 导入衬线字体 */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* 正文字体 */
+  font-family: "Noto Sans SC", Inter, system-ui, -apple-system, sans-serif;
+  /* 标题衬线字体 */
+  --font-serif: "Playfair Display", "Noto Serif SC", Georgia, serif;
+
+  line-height: 1.6;
+  font-weight: 400;
+
+  /* 浅色奶油主题 */
+  color-scheme: light;
+  color: #3d3d3d;
+  background-color: #faf8f5;
+  /* 奶油白 */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+/* 衬线标题类 */
+.font-serif {
+  font-family: var(--font-serif);
+}
